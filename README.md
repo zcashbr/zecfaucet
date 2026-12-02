@@ -5,7 +5,7 @@ It uses [zingolib-wrapper](https://github.com/james-katz/zingolib-wrapper) as  Z
 ## How to use it
 1) Clone this repo, clone zingolib-wrapper and build zingolib-wrapper
 ```
-$ git clone https://github.com/james-katz/zecfaucet.git
+$ git clone https://github.com/zcashbr/zecfaucet.git
 $ cd zecfaucet
 $ git clone https://github.com/james-katz/zingolib-wrapper
 $ cd zingolib-wrapper
@@ -46,3 +46,7 @@ $ npm run start:dev
 
 ---
 This is actually a proof of concept, there's a few bugs, and the code could improve a lot. Please take a look at the issues and fell free to send a pull request. :)
+
+## License
+
+[MIT](LICENSE). Maintained by [Zcash Brasil](https://github.com/zcashbr).
